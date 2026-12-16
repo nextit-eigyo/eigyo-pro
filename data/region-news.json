@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-16",
   "branches": [
     {
       "name": "神戸本社",
@@ -12,9 +12,34 @@
         "奈良",
         "和歌山"
       ],
-      "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverage": "medium",
+      "coverageNote": "京都でのAI/DX体験会と近畿厚生局の最新薬局一覧を確認。個別のM&A・開局報道は拾えず、卸MS情報が本命。",
+      "items": [
+        {
+          "pref": "京都",
+          "date": "2026-12-16",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "ソラミチシステムら6社、京都市で「薬局AI・DX体験会」（12月21〜25日）",
+          "summary": "AIレセコン・クラウド電子薬歴・自動受付・ピッキング監査等を実機展示と報道。※要確認 京都の薬局が他社AI製品に触れる場＝競合比較の話題が出る前後に訪問し、調剤くんV8の差別化を先回りで伝えるチャンス。",
+          "source": {
+            "label": "Dellows News",
+            "url": "https://news.dellows.jp/1236109/"
+          }
+        },
+        {
+          "pref": "大阪",
+          "date": "2026-12-01",
+          "type": "一次情報源",
+          "needsVerify": false,
+          "title": "近畿厚生局：大阪府 薬局一覧（令和8年12月1日現在・現存/休止）",
+          "summary": "開設者変更・組織変更・新規指定を前月版と突き合わせれば、新規開局や経営者交代（＝システム見直し期）の薬局を特定できる。",
+          "source": {
+            "label": "近畿厚生局",
+            "url": "https://kouseikyoku.mhlw.go.jp/kinki/2026.12_kikanzentai_osaka_yakkyoku.pdf"
+          }
+        }
+      ]
     },
     {
       "name": "福岡営業所",
@@ -28,9 +53,46 @@
         "宮崎",
         "鹿児島"
       ],
-      "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverage": "medium",
+      "coverageNote": "福岡で営業譲受・スーパー内出店・地区薬剤師会の取り組みを確認。熊本以南の個別報道は拾えず。",
+      "items": [
+        {
+          "pref": "福岡",
+          "date": "2026-12-01",
+          "type": "承継",
+          "needsVerify": true,
+          "title": "大信薬局、ファーマシー2Kから「のぞみ薬局」を営業譲受し「大信薬局勝山店」として営業開始",
+          "summary": "12月1日付の営業譲渡と同社サイトで告知。※要確認 経営者交代の店舗はシステム統一・入替が起きやすい。同社は11月にも千葉の店舗を譲受しており、譲受を続ける買い手として動向を追う価値あり。",
+          "source": {
+            "label": "大信薬局（公式サイト）",
+            "url": "https://taishinph.co.jp/"
+          }
+        },
+        {
+          "pref": "福岡",
+          "date": "2026-12-03",
+          "type": "大手再編",
+          "needsVerify": true,
+          "title": "大賀薬局、食品スーパー「ボンラパス百道店」内に調剤薬局を出店（12月1日）",
+          "summary": "ハローデイ運営のスーパー内に新規開局と報道。※要確認 地場チェーンの新規出店はスーパー/商業施設内型にシフト。新規開局情報として卸MSと共有し、周辺の独立薬局には競合出店の危機感喚起ネタに。",
+          "source": {
+            "label": "NetIB-News（データ・マックス）",
+            "url": "https://www.data-max.co.jp/article/88327"
+          }
+        },
+        {
+          "pref": "福岡",
+          "date": "2026-12-11",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "福岡市南区薬剤師会、薬局での心房細動(AF)疑い発見→受診勧奨の仕組みで7人中6人が受診",
+          "summary": "医師会などと連携した受診勧奨の取り組みと報道（同日に地元公民館巡回の健康フェア10回目も）。※要確認 健康サポート・地域連携の実績づくりに熱心な地区＝記録・連携機能の提案が刺さりやすい。",
+          "source": {
+            "label": "PHARMACY NEWSBREAK（じほう）12月11日",
+            "url": "https://pnb.jiho.jp/daily/2026-12-11"
+          }
+        }
+      ]
     },
     {
       "name": "高知営業所",
@@ -42,8 +104,21 @@
         "香川"
       ],
       "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverageNote": "四国4県の個別ニュースは拾えず。四国厚生支局の施設基準受理状況（12月10日更新）が一次情報として有効。",
+      "items": [
+        {
+          "pref": "四国全域",
+          "date": "2026-12-10",
+          "type": "一次情報源",
+          "needsVerify": false,
+          "title": "四国厚生支局：保険薬局の「施設基準の受理状況」を更新（12月10日）",
+          "summary": "どの薬局が何の加算を届け出ているか（＝改定対応の進み具合）が分かる。未届出の薬局は算定支援の提案先候補。",
+          "source": {
+            "label": "四国厚生支局",
+            "url": "https://kouseikyoku.mhlw.go.jp/shikoku/index.html"
+          }
+        }
+      ]
     },
     {
       "name": "東京事業所",
@@ -57,9 +132,46 @@
         "栃木",
         "群馬"
       ],
-      "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverage": "medium",
+      "coverageNote": "大手による都内・神奈川の中小チェーン買収が続く。M&A速報と業界紙で拾える。",
+      "items": [
+        {
+          "pref": "群馬",
+          "date": "2026-12-11",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "メディシス、群馬の1店舗が健康サポート薬局に",
+          "summary": "業界紙が報道。※要確認 群馬で健サポ化を進めるチェーンの動き。周辺の独立薬局への差別化提案のきっかけに。",
+          "source": {
+            "label": "PHARMACY NEWSBREAK（じほう）12月11日",
+            "url": "https://pnb.jiho.jp/daily/2026-12-11"
+          }
+        },
+        {
+          "pref": "東京",
+          "date": "2026-12-08",
+          "type": "M&A",
+          "needsVerify": true,
+          "title": "クオールHD、都内で調剤薬局を運営する城南あさひ薬局など3社を子会社化",
+          "summary": "都内計6店舗を取得予定（12月23日予定）と報道。※要確認 買収後はシステム統一が起きやすく、周辺独立薬局の危機感喚起ネタになる。",
+          "source": {
+            "label": "M&A Online",
+            "url": "https://maonline.jp/news/20261208a"
+          }
+        },
+        {
+          "pref": "神奈川・東京・埼玉",
+          "date": "2026-11-16",
+          "type": "M&A",
+          "needsVerify": true,
+          "title": "クリエイトSDHD、調剤薬局19店舗を運営する加藤（福生市）を子会社化",
+          "summary": "取得予定日12月15日と報道。※要確認 19店舗がドラッグ系大手傘下に入りシステム統一が見込まれる。周辺の独立薬局への「大手に負けない」提案材料に。",
+          "source": {
+            "label": "M&A Online",
+            "url": "https://maonline.jp/news/20261116b"
+          }
+        }
+      ]
     },
     {
       "name": "新潟営業所",
@@ -73,8 +185,21 @@
         "山梨"
       ],
       "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverageNote": "甲信越・北陸の個別ニュースは拾えず。厚生局の薬局一覧が一次情報源。",
+      "items": [
+        {
+          "pref": "新潟",
+          "date": "2026-11-01",
+          "type": "一次情報源",
+          "needsVerify": false,
+          "title": "関東信越厚生局：新潟県 薬局一覧（令和8年11月1日現在・現存/休止）",
+          "summary": "前月版と突き合わせれば新規指定・開設者変更の薬局を特定できる。新規開局の拾い漏れ防止に。",
+          "source": {
+            "label": "関東信越厚生局",
+            "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/155shitei_yakkyoku_niigata_r0811.pdf"
+          }
+        }
+      ]
     },
     {
       "name": "全国",
@@ -82,9 +207,58 @@
       "prefectures": [
         "全国"
       ],
-      "coverage": "thin",
-      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
-      "items": []
+      "coverage": "medium",
+      "coverageNote": "業界紙で新しい動き（OTC化・損益悪化データ・情報漏洩）を確認。AI/DXの新発表は少なめ。",
+      "items": [
+        {
+          "pref": "全国",
+          "date": "2026-12-11",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "血糖自己測定検査薬がOTC化へ：研修修了の薬剤師が対面販売（厚労省部会）",
+          "summary": "薬局の新しい役割・売上源になりうると報道。※要確認 販売記録・研修修了者管理など運用面の質問が増える可能性＝提案の話題に。",
+          "source": {
+            "label": "PHARMACY NEWSBREAK（じほう）12月11日",
+            "url": "https://pnb.jiho.jp/daily/2026-12-11"
+          }
+        },
+        {
+          "pref": "全国",
+          "date": "2026-12-11",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "東邦HDの子会社で個人情報漏洩1万3130件、日薬研修システムでも情報漏洩問題",
+          "summary": "業界で情報漏洩が相次いだと報道。※要確認 薬局のセキュリティ意識が高まる時期＝バックアップ・オン資回線・保守体制の安心感を訴求する好機。",
+          "source": {
+            "label": "PHARMACY NEWSBREAK（じほう）12月11日",
+            "url": "https://pnb.jiho.jp/daily/2026-12-11"
+          }
+        },
+        {
+          "pref": "全国",
+          "date": "2026-12-04",
+          "type": "改定・業界動向",
+          "needsVerify": true,
+          "title": "厚労省臨時調査：薬局の損益率は改定後に悪化／薬価乖離率4.4%で過去最小",
+          "summary": "改定後の薬局経営悪化と薬価差の縮小を報道。※要確認 「利益が減る中で人手をかけずに回す」＝業務効率化・算定漏れ防止の提案根拠になる新データ。",
+          "source": {
+            "label": "薬事日報 2026/12/04",
+            "url": "https://www.yakuji.co.jp/entry142538.html"
+          }
+        },
+        {
+          "pref": "全国",
+          "date": "2026-11-27",
+          "type": "業界動向",
+          "needsVerify": true,
+          "title": "生成AIを活用した服薬指導支援：日本薬剤師会学術大会セミナー動画を公開（PHC）",
+          "summary": "競合ベンダーが生成AI服薬指導支援を前面に。※要確認 顧客から「AIは？」と聞かれる前に自社の対応方針を準備しておきたい。",
+          "source": {
+            "label": "PHC（メディコム）",
+            "url": "https://www.phchd.com/jp/medicom/park/event/video/ph-tele-digital-care"
+          }
+        }
+      ]
     }
   ]
 }
