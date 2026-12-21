@@ -12,46 +12,9 @@
         "奈良",
         "和歌山"
       ],
-      "coverage": "medium",
-      "coverageNote": "滋賀のM&A・大手の新規開局・京都の競合体験会を確認。兵庫ピンポイントは拾えず、県薬剤師会・卸MSの一次情報が本命。",
-      "items": [
-        {
-          "pref": "京都",
-          "date": "2026-12-21",
-          "type": "業界動向",
-          "needsVerify": true,
-          "title": "京都市で薬局AI・DX体験会（12/21〜25）",
-          "summary": "電子薬歴・AIレセコン・自動受付・ピッキング監査等を実機体験できる競合系イベント。関西の薬局がどの機能に関心を持つかの把握材料。※要確認（日程・主催）",
-          "source": {
-            "label": "dellows news",
-            "url": "https://news.dellows.jp/1236109/"
-          }
-        },
-        {
-          "pref": "大阪・奈良",
-          "date": "2026-12-10",
-          "type": "大手再編",
-          "needsVerify": true,
-          "title": "日本調剤、12月度に奈良（天理いこい薬局）・大阪などで新規開局",
-          "summary": "大手が12/1付で奈良・大阪に新店。周辺の個人薬局は競合増で設備・サービス見直しの動機が生まれやすく、入替提案のきっかけに。※要確認（大阪の店舗名は未確認）",
-          "source": {
-            "label": "日本調剤 プレスリリース（digitalpr）",
-            "url": "https://digitalpr.jp/pdf.php?r=150388"
-          }
-        },
-        {
-          "pref": "滋賀",
-          "date": "2026-11-25",
-          "type": "M&A",
-          "needsVerify": true,
-          "title": "ソフィアHD、近江八幡市の調剤薬局運営メイプルを子会社化（取得予定12/14）",
-          "summary": "滋賀の中堅薬局がグループ入り。親会社変更時はシステム統一・入替の検討が起きやすいので、卸MS経由で動向確認を。※要確認（取得価額・日付）",
-          "source": {
-            "label": "MAonline",
-            "url": "https://maonline.jp/news/20261125a"
-          }
-        }
-      ]
+      "coverage": "thin",
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
+      "items": []
     },
     {
       "name": "福岡営業所",
@@ -65,46 +28,9 @@
         "宮崎",
         "鹿児島"
       ],
-      "coverage": "medium",
-      "coverageNote": "福岡の出店・営業譲渡は拾えた。熊本・鹿児島など他県の12月情報は無し。",
-      "items": [
-        {
-          "pref": "福岡",
-          "date": "2026-12-01",
-          "type": "承継",
-          "needsVerify": true,
-          "title": "大信薬局、ファーマシー2Kから「のぞみ薬局」を営業譲受し勝山店として営業開始",
-          "summary": "地場チェーンが個人薬局を引き継ぐ承継型の動き。同様に後継者に悩む薬局は周辺にもあり、承継時のシステム切替提案の材料に。※要確認",
-          "source": {
-            "label": "大信薬局 公式サイト",
-            "url": "https://taishinph.co.jp/"
-          }
-        },
-        {
-          "pref": "福岡",
-          "date": "2026-12-01",
-          "type": "大手再編",
-          "needsVerify": true,
-          "title": "大賀薬局、スーパー「ボンラパス百道店」内に調剤薬局を出店",
-          "summary": "スーパー内調剤の出店が福岡で続く（スギ×トライアルも同様）。面処方獲得競争の激化は周辺個人薬局の差別化ニーズにつながる。※要確認",
-          "source": {
-            "label": "NetIB-News",
-            "url": "https://www.data-max.co.jp/article/88327"
-          }
-        },
-        {
-          "pref": "九州全域",
-          "date": "2026-12-21",
-          "type": "業界動向",
-          "needsVerify": true,
-          "title": "九州・山口の大規模小売店舗新設届出、11月判明5件のうち4件がドラッグストア",
-          "summary": "ドラッグストアの出店攻勢が継続。調剤併設が多く、門前・面の個人薬局への圧力が強まる地域の把握に。※要確認",
-          "source": {
-            "label": "NetIB-News",
-            "url": "https://www.data-max.co.jp/article/88419"
-          }
-        }
-      ]
+      "coverage": "thin",
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
+      "items": []
     },
     {
       "name": "高知営業所",
@@ -116,7 +42,7 @@
         "香川"
       ],
       "coverage": "thin",
-      "coverageNote": "直近30日の具体ニュースは拾えず。四国厚生支局の届出受理一覧・県薬剤師会・卸MSの一次情報が本命。",
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
       "items": []
     },
     {
@@ -131,46 +57,9 @@
         "栃木",
         "群馬"
       ],
-      "coverage": "good",
-      "coverageNote": "大手のM&A・開局・グループ再編を確認。",
-      "items": [
-        {
-          "pref": "東京",
-          "date": "2026-12-08",
-          "type": "M&A",
-          "needsVerify": true,
-          "title": "クオールHD、都内の城南あさひ薬局など調剤薬局3社（計6店舗）を子会社化（譲渡実行12/23予定）",
-          "summary": "都心の在宅・かかりつけ型薬局が大手傘下に。グループ入り後はシステム統一が進むため、当該エリアの既存顧客・見込み先への影響を確認。※要確認",
-          "source": {
-            "label": "MAonline",
-            "url": "https://maonline.jp/news/20261208a"
-          }
-        },
-        {
-          "pref": "東京",
-          "date": "2026-12-10",
-          "type": "大手再編",
-          "needsVerify": true,
-          "title": "日本調剤、中央区築地に「築地市場薬局」を12/1開局",
-          "summary": "都心で大手の新規出店が継続。周辺の個人薬局の競争環境変化をチェック。※要確認",
-          "source": {
-            "label": "日本調剤 プレスリリース（digitalpr）",
-            "url": "https://digitalpr.jp/pdf.php?r=150388"
-          }
-        },
-        {
-          "pref": "茨城",
-          "date": "2026-12-01",
-          "type": "大手再編",
-          "needsVerify": true,
-          "title": "総合メディカル、グループ会社ひたちなか薬業を吸収合併",
-          "summary": "大手のグループ内統合。統合に伴う店舗運営・システムの見直し有無を卸MS経由で確認したい。※要確認",
-          "source": {
-            "label": "総合メディカル お知らせ",
-            "url": "https://www.sogo-medical.co.jp/ja/news/20261201_01.html"
-          }
-        }
-      ]
+      "coverage": "thin",
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
+      "items": []
     },
     {
       "name": "新潟営業所",
@@ -184,21 +73,8 @@
         "山梨"
       ],
       "coverage": "thin",
-      "coverageNote": "直近30日の具体ニュースは拾えず。関東信越厚生局の保険薬局指定一覧（新規指定＝新規開局の手がかり）が一次情報源。",
-      "items": [
-        {
-          "pref": "新潟",
-          "date": "2026-12-21",
-          "type": "一次情報源",
-          "needsVerify": false,
-          "title": "関東信越厚生局：新潟県の保険薬局 新規指定一覧（令和8年11月分）",
-          "summary": "新規指定＝新規開局・開設者変更の手がかり。月次で確認し、開局直後の薬局や承継先をリスト化するのに使える。",
-          "source": {
-            "label": "関東信越厚生局",
-            "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/155shitei_yakkyoku_niigata_r0811.pdf"
-          }
-        }
-      ]
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
+      "items": []
     },
     {
       "name": "全国",
@@ -206,46 +82,9 @@
       "prefectures": [
         "全国"
       ],
-      "coverage": "medium",
-      "coverageNote": "競合系ベンダーの新製品・日薬の新事業を確認。",
-      "items": [
-        {
-          "pref": "全国",
-          "date": "2026-12-18",
-          "type": "業界動向",
-          "needsVerify": true,
-          "title": "日本薬剤師会、「身近な相談窓口としての薬局」推進事業を展開／日薬アプリにアンケート機能",
-          "summary": "「まず薬局へ」の定着を狙う新事業。相談対応・記録の仕組みを持つ薬局が求められる流れで、薬歴・患者管理機能の訴求材料に。※要確認",
-          "source": {
-            "label": "ドラビズ on-line",
-            "url": "https://www.dgs-on-line.com/articles/3434"
-          }
-        },
-        {
-          "pref": "全国",
-          "date": "2026-12-14",
-          "type": "業界動向",
-          "needsVerify": true,
-          "title": "EMシステムズ、薬局向け受付・呼び出しシステムの開発を開始（2027年春提供目標）",
-          "summary": "レセコン競合が受付周りに領域拡大。商談で比較されやすいので、自社の受付・呼出連携の回答を準備しておきたい。※要確認",
-          "source": {
-            "label": "財経新聞",
-            "url": "https://www.zaikei.co.jp/article/20261214/882028.html"
-          }
-        },
-        {
-          "pref": "全国",
-          "date": "2026-12-08",
-          "type": "業界動向",
-          "needsVerify": true,
-          "title": "MG-DX「薬急便 遠隔接客AIアシスタント」に患者スマホ型の店内オンライン服薬指導プランを追加",
-          "summary": "AI受付＋遠隔薬剤師の服薬指導が具体化。薬剤師不足の薬局からの相談が増えそうなテーマ。※要確認",
-          "source": {
-            "label": "MG-DX プレスリリース",
-            "url": "https://www.mg-dx.co.jp/news/pressrelease"
-          }
-        }
-      ]
+      "coverage": "thin",
+      "coverageNote": "今回はネット上で具体ニュースを拾えず。県薬剤師会・卸MSの一次情報が本命。",
+      "items": []
     }
   ]
 }
